@@ -1,0 +1,63 @@
+/* ================= ROOT ================= */
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial";
+    -fx-background-color: #f4f4f4;
+}
+
+/* ================= TOP BAR ================= */
+
+.top-bar {
+    -fx-background-color: #f2f2f2;
+    -fx-padding: 10;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+    -fx-background-color: #fafafa;
+    -fx-padding: 12;
+}
+
+/* ================= METALLIC CARD ================= */
+
+.dashboard-card {
+    -fx-background-color: linear-gradient(to bottom, #f7f7f7, #eaeaea);
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #d0d0d0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 18, 0, 0, 4);
+    -fx-padding: 16;
+}
+
+.dashboard-card:hover {
+    -fx-background-color: linear-gradient(to bottom, #f9f9f9, #ececec);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 24, 0, 0, 6);
+}
+
+/* ================= CARD TEXT ================= */
+
+.card-title {
+    -fx-font-size: 13px;
+    -fx-text-fill: #555555;
+}
+
+.card-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222222;
+}
+
+.card-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+}
+
+/* ================= BACK BUTTON ================= */
+
+.back-button {
+    -fx-background-color: transparent;
+    -fx-font-size: 13px;
+    -fx-text-fill: #444444;
+    -fx-cursor: hand;
+}

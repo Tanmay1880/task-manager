@@ -1,0 +1,10 @@
+com\tanmay\taskmanager\ui\dialog\TaskFormDialog$Mode.class
+com\tanmay\taskmanager\ui\view\AddTaskDialog.class
+com\tanmay\taskmanager\ui\view\TaskListView.class
+com\tanmay\taskmanager\ui\layout\MainLayout.class
+com\tanmay\taskmanager\ui\view\AnalyticsView.class
+com\tanmay\taskmanager\ui\dialog\TaskFormDialog.class
+com\tanmay\taskmanager\ui\controller\TaskUIController.class
+com\tanmay\taskmanager\util\LocalDateAdapter.class
+com\tanmay\taskmanager\ui\view\TaskDetailView.class
+com\tanmay\taskmanager\ui\dialog\TaskFormDialog$1.class
